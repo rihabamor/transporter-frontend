@@ -1,0 +1,10 @@
+<div class="container mt-5">
+  <h2>Mon Profil</h2>
+
+  <p><b>Email :</b> {{ user.email }}</p>
+  <p><b>Nom :</b> {{ user.username }}</p>
+
+<button class="btn btn-danger" (click)="auth.logout()">
+Déconnexion </button>
+
+</div>

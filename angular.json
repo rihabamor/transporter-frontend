@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "15924da6-8dc8-4fbf-b9ba-a7016fcc0434"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -25,6 +26,10 @@
               }
             ],
             "styles": [
+              "node_modules/@angular/material/prebuilt-themes/indigo-pink.css",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },
